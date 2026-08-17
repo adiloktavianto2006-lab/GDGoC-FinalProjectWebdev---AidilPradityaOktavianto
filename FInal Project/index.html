@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Aidil — Portofolio</title>
+<meta name="description" content="Portofolio Nama Kamu — Web Developer">
+
+<!-- Font dari Google Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ======================================================
+     NAVIGASI (tidak perlu diedit, kecuali mau ubah urutan menu)
+====================================================== -->
+<button class="nav-toggle" id="navToggle" aria-label="Buka menu" aria-expanded="false">
+  <span></span><span></span><span></span>
+</button>
+
+<nav class="sidenav" id="sideNav">
+  <a href="#hero" class="nav-logo">AP</a>
+  <ul class="nav-list">
+    <li><a href="#about" class="nav-link"><span class="nav-num">01</span>me</a></li>
+    <li><a href="#skills" class="nav-link"><span class="nav-num">02</span>skills</a></li>
+    <li><a href="#projects" class="nav-link"><span class="nav-num">03</span>projects</a></li>
+    <li><a href="#certificates" class="nav-link"><span class="nav-num">04</span>certificates</a></li>
+    <li><a href="#contact" class="nav-link"><span class="nav-num">05</span>contact</a></li>
+  </ul>
+</nav>
+
+<main>
+
+  <!-- ======================================================
+       1. HERO — Nama & Foto
+       ✏️ EDIT: nama, jabatan/role, foto, daftar "roles" ada di script.js
+  ====================================================== -->
+  <section id="hero" class="hero section">
+    <div class="hero-grid">
+      <div class="hero-text">
+        <p class="eyebrow">Hello World</p>
+        <h1 class="hero-name">Aidil<br>Praditya O<span class="dot">.</span></h1>
+        <p class="hero-role">
+          <span id="typedRole">scientist</span><span class="cursor">|</span>
+        </p>
+        <p class="hero-desc">
+          <!-- ✏️ EDIT: kalimat pembuka singkat tentang dirimu -->
+          Im a Physicist at Sepuluh Nopember Institute of Technology 
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">My Project</a>
+          <a href="#contact" class="btn btn-ghost">Get Contact With Me</a>
+        </div>
+      </div>
+
+      <div class="hero-photo-wrap">
+        <div class="hero-photo-frame">
+          <!-- ✏️ EDIT: ganti src di bawah ini dengan foto kamu -->
+          <!-- Simpan foto di folder: assets/images/profile.jpg -->
+          <img src="Foto porto webdev.jpeg" alt="Foto Nama Kamu" class="hero-photo" id="profileImg">
+        </div>
+        <span class="tag-float tag-float-1">open for colaboration</span>
+        <span class="tag-float tag-float-2">est. 2025</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       2. ABOUT — Tentang Diri
+       ✏️ EDIT: teks bio dan 3 angka statistik (opsional)
+  ====================================================== -->
+  <section id="about" class="section">
+    <p class="eyebrow">// 01 · About-me</p>
+    <div class="about-grid">
+      <div class="about-copy">
+        <h2 class="section-title">About Aidil</h2>
+        <p>
+          <!-- ✏️ EDIT: paragraf 1 -->
+          I am a Physics student at Sepuluh Nopember Institute of Technology with an interest in nanomaterials and medical physics. In addition to studying theory in the classroom, I apply those theories directly in the laboratory.
+        </p>
+        <p>
+          <!-- ✏️ EDIT: paragraf 2 -->
+          I am highly interested in joining a company specializing in advanced materials and medical physics; my analytical skills and ability to apply physics theory would enable me to support research into new innovations.
+        </p>
+      </div>
+      <div class="about-stats">
+        <!-- ✏️ EDIT: ganti angka & label sesuai dirimu, atau hapus jika tidak perlu -->
+        <div class="stat-card">
+          <span class="stat-num">20+</span>
+          <span class="stat-label">Committee Experience</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Academic Certificate</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-num">1 year</span>
+          <span class="stat-label">Teaching Experience</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       3. SKILLS — Teknologi yang Dikuasai
+       ✏️ EDIT: tambah/hapus <li> di dalam setiap <ul class="chip-list">
+  ====================================================== -->
+  <section id="skills" class="section">
+    <p class="eyebrow">// 02 · Skills</p>
+    <h2 class="section-title">Skill &amp; Tools</h2>
+
+    <div class="skills-grid">
+      <div class="skill-group">
+        <h3 class="skill-group-title">Languages</h3>
+        <ul class="chip-list">
+          <!-- ✏️ EDIT: sesuaikan daftar skill -->
+          <li class="chip">HTML</li>
+          <li class="chip">CSS</li>
+          <li class="chip">JavaScript</li>
+          <li class="chip">Mathlab</li>
+          <li class="chip">Phyton</li>
+          <li class="chip">C++</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Soft Skill</h3>
+        <ul class="chip-list">
+          <li class="chip">Public Speaking</li>
+          <li class="chip">Problem Solving</li>
+          <li class="chip">Adaptive</li>
+        </ul>
+      </div>
+
+      <div class="skill-group">
+        <h3 class="skill-group-title">Tools</h3>
+        <ul class="chip-list">
+          <li class="chip">Git &amp; GitHub</li>
+          <li class="chip">VS Code</li>
+          <li class="chip">Capcut</li>
+          <li class="chip">Canva</li>
+          <li class="chip">Microsoft Office</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================================================
+       4. PROJECTS — Minimal 1 Project/Karya
+       ✏️ EDIT: ganti gambar, judul, deskripsi, tag, dan link
+       ➕ Untuk menambah project baru, copy 1 blok <article class="project-card"> ... </article>
+  ====================================================== -->
+  <section id="projects" class="section">
+    <p class="eyebrow">// 03 · Projects</p>
+    <h2 class="section-title">Projects</h2>
+
+    <div class="project-list">
+
+      <!-- ============ PROJECT CARD 1 (copy blok ini untuk project lain) ============ -->
+      <article class="project-card">
+        <div class="project-media">
+          <div class="browser-frame">
+            <div class="browser-dots"><span></span><span></span><span></span></div>
+            <!-- ✏️ EDIT: simpan gambar/screenshot project di assets/images/projects/ -->
+            <img src="Foto Projek.png" alt="Tampilan Project Satu" class="project-img">
+          </div>
+        </div>
+        <div class="project-info">
+          <h3 class="project-title"><!-- ✏️ EDIT --> First Project GDGoC</h3>
+          <p class="project-desc">
+            <!-- ✏️ EDIT: deskripsi singkat, masalah apa yang diselesaikan project ini -->
+            A simple website created to practice using HTML, CSS, and JavaScript to build an interactive interface.
+          </p>
+          <ul class="tag-list">
+            <!-- ✏️ EDIT: teknologi yang dipakai di project ini -->
+            <li>HTML</li><li>CSS</li><li>JavaScript</li>
+          </ul>
+          <div class="project-links">
+            <!-- ✏️ EDIT: ganti # dengan link asli -->
+            <a href="#" class="link-btn" target="_blank" rel="noopener">Website ↗</a>
+            <a href="https://github.com/adiloktavianto2006-lab/GDGoC-WebDev-Aidil-Praditya-Oktavianto/tree/main/tugas-1" class="link-btn" target="_blank" rel="noopener">Source Code ↗</a>
+          </div>
+        </div>
+      </article>
+      <!-- ============ END PROJECT CARD 1 ============ -->
+
+    </div>
+  </section>
+
+  <!-- ======================================================
+       5. CERTIFICATES — Sertifikat
+       ✏️ EDIT: simpan gambar sertifikat di assets/images/certificates/
+       ➕ Untuk menambah sertifikat baru, copy 1 blok <figure class="cert-card"> ... </figure>
+  ====================================================== -->
+  <section id="certificates" class="section">
+    <p class="eyebrow">// 04 · Certificates</p>
+    <h2 class="section-title">Certificates</h2>
+    <p class="section-sub">Click the image to zoom.</p>
+
+    <div class="cert-board">
+
+      <!-- ============ CERTIFICATE CARD 1 (copy blok ini untuk sertifikat lain) ============ -->
+      <figure class="cert-card cert-tilt-1">
+        <span class="cert-pin"></span>
+        <!-- ✏️ EDIT: ganti src dengan gambar sertifikatmu -->
+        <img src="Aidil Sertif OSIS.png" alt="Sertifikat 1" class="cert-img">
+        <figcaption class="cert-caption"><!-- ✏️ EDIT --> Student Council certificate</figcaption>
+      </figure>
+
+      <!-- ============ CERTIFICATE CARD 2 ============ -->
+      <figure class="cert-card cert-tilt-2">
+        <span class="cert-pin"></span>
+        <img src="Aidil Praditya Oktavianto S2C.png" alt="Sertifikat 2" class="cert-img">
+        <figcaption class="cert-caption">Mathematical physics competition</figcaption>
+      </figure>
+
+      <figure class="cert-card cert-tilt-1">
+        <span class="cert-pin"></span>
+        <!-- ✏️ EDIT: ganti src dengan gambar sertifikatmu -->
+        <img src="Sertif SL.png" alt="Sertifikat 3" class="cert-img">
+        <figcaption class="cert-caption"><!-- ✏️ EDIT --> Volunteer certificate</figcaption>
+      </figure>
+
+    </div>
+  </section>
+
+  <!-- ======================================================
+       6. CONTACT — Email, LinkedIn, GitHub
+       ✏️ EDIT: ganti semua href="#" dan teks di bawahnya
+  ====================================================== -->
+  <section id="contact" class="section">
+    <p class="eyebrow">// 05 · contact-me</p>
+    <h2 class="section-title">Lets Connect</h2>
+    <p class="section-sub">
+      Open to collaborations, internships, or just a chat.
+    </p>
+
+    <div class="contact-grid">
+      <!-- ✏️ EDIT: ganti alamat email -->
+      <button class="contact-card" id="emailCard" data-email="namakamu@email.com">
+        <span class="contact-icon" aria-hidden="true">✉</span>
+        <span class="contact-label">Email</span>
+        <span class="contact-value" id="emailValue">adiloktavianto2006@gmail.com</span>
+        <span class="contact-hint" id="emailHint">Click to copy</span>
+      </button>
+
+      <!-- ✏️ EDIT: ganti link LinkedIn -->
+      <a class="contact-card" href="https://www.linkedin.com/in/aidil-praditya-oktavianto-22126a352/" target="_blank" rel="noopener">
+        <span class="contact-icon" aria-hidden="true">in</span>
+        <span class="contact-label">LinkedIn</span>
+        <span class="contact-value">Aidil Praditya Oktavianto</span>
+      </a>
+
+      <!-- ✏️ EDIT: ganti link Instagram -->
+      <a class="contact-card" href="https://www.instagram.com/aidilokvnto" target="_blank" rel="noopener">
+        <span class="contact-icon" aria-hidden="true">&lt;/&gt;</span>
+        <span class="contact-label">Instagram</span>
+        <span class="contact-value">aidilokvnto</span>
+      </a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <!-- ✏️ EDIT: nama kamu -->
+    <p>&copy; <span id="year"></span> Aidil. Made with HTML, CSS &amp; JavaScript.</p>
+  </footer>
+
+</main>
+
+<!-- Lightbox untuk sertifikat (jangan diedit) -->
+<div class="lightbox" id="lightbox">
+  <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+  <img src="" alt="" id="lightboxImg">
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
